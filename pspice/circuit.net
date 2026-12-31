@@ -1,0 +1,71 @@
+* source HW1
+M_M1         N143710 N14379 0 0 Mbreakn  
++ L=1u  
++ W=10u         
+V_V1         N143710 0 5
+V_V2         N14379 0 2
+M_B1         VOUT3 0 N187770 N187770 Mbreakn  
++ L=1u  
++ W=10u         
+M_c         N18625 N18529 N22519 N22519 Mbreakp  
++ L=1u  
++ W=10u         
+M_A         VOUT3 0 N18625 N18625 MbreakP  
++ L=1u  
++ W=10u         
+M_B         VOUT3 0 N18625 N18625 MbreakP  
++ L=1u  
++ W=10u         
+M_C1         VOUT3 N18529 0 0 Mbreakn  
++ L=1u  
++ W=10u         
+M_A1         N187770 0 0 0 MbreakN  
++ L=1u  
++ W=10u         
+V_V6         N22519 0 5
+V_V7         N18529 0 5
+R_R1         VOUT3 0  12k TC=0,0 
+M_C19         VOUT9 N24128 0 0 Mbreakn  
++ L=1u  
++ W=10u         
+M_A19         N244220 N24216 0 0 MbreakN  
++ L=1u  
++ W=10u         
+V_V9         N24216 0 5
+M_A9         VOUT9 N24216 N24250 N24250 MbreakP  
++ L=1u  
++ W=10u         
+C_C29         VOUT9 0  1n  TC=0,0 
+M_c9         N24250 N24128 N24216 N24216 Mbreakp  
++ L=1u  
++ W=10u         
+M_B9         VOUT9 0 N24250 N24250 MbreakP  
++ L=1u  
++ W=10u         
+M_B19         VOUT9 0 N244220 N244220 Mbreakn  
++ L=1u  
++ W=10u         
+V_V11         N24128 0  
++PULSE 0 5 50u 10u 10u 30u 100u
+V_V13         N30130 0 5
+V_V12         N30006 0  
++PULSE 0 5 50u 10u 10u 30u 100u
+M_B20         VOUT10 0 N30190 N30190 MbreakP  
++ L=1u  
++ W=13u         
+M_C32         VOUT10 N30006 0 0 Mbreakn  
++ L=1u  
++ W=10u         
+C_C31         VOUT10 0  1n  TC=0,0 
+M_B21         VOUT10 0 N303620 N303620 Mbreakn  
++ L=1u  
++ W=10u         
+M_A21         N303620 N30130 0 0 MbreakN  
++ L=1u  
++ W=10u         
+M_c30         N30190 N30006 N30130 N30130 Mbreakp  
++ L=1u  
++ W=13u         
+M_A20         VOUT10 N30130 N30190 N30190 MbreakP  
++ L=1u  
++ W=13u         
